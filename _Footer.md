@@ -1,0 +1,5 @@
+1. [Introduction](https://github.com/akshayparopkari/RNAseq/wiki/1.-Introduction) 
+2. [Accessing MERCED cluster](https://github.com/akshayparopkari/RNAseq/wiki/2.-Accessing-MERCED-cluster)
+3. [Loading RNAseq environment](https://github.com/akshayparopkari/RNAseq/wiki/3.-Loading-RNAseq-environment)
+4. [Creating input data folder](https://github.com/akshayparopkari/RNAseq/wiki/4.-Creating-input-data-folder)
+5. [Running RNAseq pipeline as a MERCED job](https://github.com/akshayparopkari/RNAseq/wiki/5.-Running-RNAseq-pipeline-as-a-MERCED-job)
