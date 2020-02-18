@@ -1,4 +1,4 @@
-**Table of contents**
+**Quick Access**
 
 1. [Introduction](https://github.com/akshayparopkari/RNAseq/wiki/1.-Introduction) 
 2. [Accessing MERCED cluster](https://github.com/akshayparopkari/RNAseq/wiki/2.-Accessing-MERCED-cluster)
