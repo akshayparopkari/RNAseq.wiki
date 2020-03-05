@@ -9,3 +9,4 @@
    2. [Required changes to the job template file](https://github.com/akshayparopkari/RNAseq/wiki/5.-Running-RNAseq-pipeline-as-a-MERCED-job#required-changes-to-the-job-template-file)
    3. [Example of changed job template file](https://github.com/akshayparopkari/RNAseq/wiki/5.-Running-RNAseq-pipeline-as-a-MERCED-job#example-of-changed-job-template-file)
    4. [Submitting jobs to MERCED](https://github.com/akshayparopkari/RNAseq/wiki/5.-Running-RNAseq-pipeline-as-a-MERCED-job#submitting-job-to-merced)
+6. [Output files](https://github.com/akshayparopkari/RNAseq/wiki/6.-Output-files)
